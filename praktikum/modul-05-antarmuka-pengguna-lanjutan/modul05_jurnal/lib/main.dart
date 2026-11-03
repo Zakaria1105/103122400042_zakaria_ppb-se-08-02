@@ -25,7 +25,6 @@ class MyApp extends StatelessWidget {
   }
 }
 
-// Halaman utama dan navigasi
 class MainPage extends StatefulWidget {
   const MainPage({super.key});
 
@@ -78,11 +77,6 @@ class _MainPageState extends State<MainPage> {
   }
 }
 
-// ==================================================
-// 1. HALAMAN BERANDA
-// Menggunakan Stack sesuai ketentuan jurnal
-// ==================================================
-
 class BerandaPage extends StatelessWidget {
   const BerandaPage({super.key});
 
@@ -91,7 +85,6 @@ class BerandaPage extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          // Background biru
           Container(
             decoration: const BoxDecoration(
               gradient: LinearGradient(
@@ -105,7 +98,6 @@ class BerandaPage extends StatelessWidget {
             ),
           ),
 
-          // Judul di bagian atas
           const SafeArea(
             child: Align(
               alignment: Alignment.topCenter,
@@ -123,7 +115,6 @@ class BerandaPage extends StatelessWidget {
             ),
           ),
 
-          // Panel putih di bagian bawah
           Align(
             alignment: Alignment.bottomCenter,
             child: Container(
@@ -197,16 +188,9 @@ class BerandaPage extends StatelessWidget {
   }
 }
 
-// ==================================================
-// 2. HALAMAN PESAN
-// Menggunakan List<Map<String, dynamic>> dan ListView
-// ==================================================
-
 class PesanPage extends StatelessWidget {
   const PesanPage({super.key});
 
-  // Setiap Map memiliki 4 key-value pair:
-  // 3 String dan 1 Color.
   final List<Map<String, dynamic>> pesan = const [
     {
       'nama': 'Vio',
@@ -293,11 +277,6 @@ class PesanPage extends StatelessWidget {
     );
   }
 }
-
-// ==================================================
-// 3. HALAMAN BIODATA
-// Menggunakan Form dan TextField
-// ==================================================
 
 class BiodataPage extends StatelessWidget {
   const BiodataPage({super.key});
